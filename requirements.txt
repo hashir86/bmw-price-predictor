@@ -1,0 +1,6 @@
+flask
+gunicorn
+joblib
+pandas
+pyarrow
+scikit-learn==1.9.1
